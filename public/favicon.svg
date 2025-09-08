@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="100,10 190,55 190,145 100,190 10,145 10,55" 
+           fill="#0A2A66" stroke="#2F66C7" stroke-width="5"/>
+  <text x="50%" y="55%" text-anchor="middle" font-size="80" font-family="Poppins, Arial, sans-serif" 
+        fill="white" dy=".3em">C</text>
+</svg>
